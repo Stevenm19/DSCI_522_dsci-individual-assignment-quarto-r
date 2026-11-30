@@ -62,7 +62,26 @@ div.sourceCode
 @media screen {
 pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="qmd_example_files/libs/clipboard/clipboard.min.js"></script>
@@ -109,10 +128,12 @@ window.Quarto = {
 
 </head>
 
-<body class="fullcontent quarto-light">
+<body class="quarto-light">
 
 <div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
-
+<div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+  
+<div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="qmd_example.pdf"><i class="bi bi-file-pdf"></i>Typst</a></li></ul></div></div>
 <main class="content" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
@@ -155,13 +176,13 @@ window.Quarto = {
 ℹ Use the conflicted package (&lt;http://conflicted.r-lib.org/&gt;) to force all conflicts to become errors</code></pre>
 </div>
 </div>
-<p>Aim</p>
+<p>#Aim</p>
 <p>This project explores the historical population of horses in Canada between 1906 and 1972 for each province.</p>
-<p>Data</p>
-<p>Horse population data were sourced from the <a href="http://open.canada.ca/en/open-data">Government of Canada’s Open Data website</a> (Government of Canada, 2017a and Government of Canada, 2017b).</p>
-<p>Methods</p>
-<p>The R programming language (R Core Team, 2019) and the following R packages were used to perform the analysis: knitr (Xie 2014), tidyverse (Wickham 2017), and Quarto (Allaire et al 2022). <em>Note: this report is adapted from Timbers (2020).</em></p>
-<p>Results</p>
+<p>#Data</p>
+<p>Horse population data were sourced from the <a href="http://open.canada.ca/en/open-data">Government of Canada’s Open Data website</a> <span class="citation" data-cites="horses1 horses2">(<a href="#ref-horses1" role="doc-biblioref">Government of Canada 2017a</a>, <a href="#ref-horses2" role="doc-biblioref">2017b</a>)</span>.</p>
+<p>#Methods</p>
+<p>The R programming language (R Core Team, 2019) and the following R packages were used to perform the analysis: knitr <span class="citation" data-cites="knitr">(<a href="#ref-knitr" role="doc-biblioref">Xie 2014</a>)</span>, tidyverse [tidyverse], and Quarto [Allaire_Quarto_2022]. <em>Note: this report is adapted from Timbers (2020).</em></p>
+<p>#Results</p>
 <p><img src="../results/horse_pops_plot.png" class="img-fluid"></p>
 <p>Figure 1: Horse populations for all provinces in Canada from 1906 - 1972.</p>
 <p>We can see from Figure 1 that Ontario, Saskatchewan and Alberta have had the highest horse populations in Canada. All provinces have had a decline in horse populations since 1940. This is likely due to the rebound of the Canadian automotive industry after the Great Depression and the Second World War. An interesting follow-up visualisation would be car sales per year for each Province over the time period visualised above to further support this hypothesis.</p>
@@ -236,9 +257,20 @@ dbl (1): Std
 <p><img src="../results/horse_pop_plot_largest_sd.png" class="img-fluid"></p>
 <p>Figure 2: Horse populations for the province with the largest standard deviation</p>
 <p>In Figure 2 we zoom in and look at the province of ???, which had the largest spread of values in terms of standard deviation.</p>
-<p>References</p>
+<p>#References</p>
 
-</main>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-horses1" class="csl-entry" role="listitem">
+Government of Canada. 2017a. <em>Horses, Number on Farms at June 1 and at December 1</em>. Open Government - Open Data. <a href="https://open.canada.ca/data/en/dataset/a3ecf553-8ec4-4551-a0fe-8df1472c6cf7">https://open.canada.ca/data/en/dataset/a3ecf553-8ec4-4551-a0fe-8df1472c6cf7</a>.
+</div>
+<div id="ref-horses2" class="csl-entry" role="listitem">
+Government of Canada. 2017b. <em>Horses, Number on Farms at June 1, Farm Value Per Head and Total Farm Value</em>. Open Government - Open Data. <a href="https://open.canada.ca/data/en/dataset/e175ef9c-98f0-49b3-8131-ca0e3895a0cb">https://open.canada.ca/data/en/dataset/e175ef9c-98f0-49b3-8131-ca0e3895a0cb</a>.
+</div>
+<div id="ref-knitr" class="csl-entry" role="listitem">
+Xie, Yihui. 2014. <span>“Knitr: A Comprehensive Tool for Reproducible Research in <span>R</span>.”</span> In <em>Implementing Reproducible Computational Research</em>, edited by Victoria Stodden, Friedrich Leisch, and Roger D. Peng. Chapman; Hall/CRC. <a href="http://www.crcpress.com/product/isbn/9781466561595">http://www.crcpress.com/product/isbn/9781466561595</a>.
+</div>
+</div></section></div></main>
 <!-- /main column -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
