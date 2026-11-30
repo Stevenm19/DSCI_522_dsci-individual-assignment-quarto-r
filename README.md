@@ -52,6 +52,9 @@ then run:
 docker compose down
 ```
 
+### Link to the report
+https://stevenm19.github.io/DSCI_522_dsci-individual-assignment-quarto-r/
+
 ## Developer notes (teaching team)
 
 The image is built from the `Dockerfile`:
